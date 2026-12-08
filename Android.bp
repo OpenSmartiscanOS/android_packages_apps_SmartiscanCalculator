@@ -1,0 +1,27 @@
+// P0.7: org.smartiscan.calculator, a rewrite of the A11 calculator (CalculatorSmartisan).
+// Public API only (sdk_version: current) plus the Smartiscan SDK and design system libraries.
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanCalculator",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "36",
+    libs: [
+        "org.smartiscan.ui.stubs",
+        "org.smartiscan.sdk.stubs",
+    ],
+    uses_libs: [
+        "org.smartiscan.ui",
+        "org.smartiscan.sdk",
+    ],
+    system_ext_specific: true,
+    optimize: {
+        enabled: false,
+    },
+}

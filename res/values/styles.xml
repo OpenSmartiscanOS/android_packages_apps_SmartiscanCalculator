@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The window is covered by the themed background; the colour only shows before the first frame. -->
+    <style name="CalculatorTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <!-- keys draw their own focused state (btn_focus); no platform grey focus box on top -->
+        <item name="android:defaultFocusHighlightEnabled">false</item>
+    </style>
+</resources>

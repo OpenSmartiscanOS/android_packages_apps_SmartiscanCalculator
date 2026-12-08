@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.smartiscan.calculator">
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher"
+        android:name=".CalculatorApp"
+        android:supportsRtl="false"
+        android:theme="@style/CalculatorTheme">
+
+        <activity
+            android:name=".Calculator"
+            android:exported="true"
+            android:launchMode="singleInstance"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            android:configChanges="smallestScreenSize|screenSize|orientation|keyboardHidden|keyboard|screenLayout|density|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.APP_CALCULATOR" />
+            </intent-filter>
+        </activity>
+
+        <!-- Over the lock screen, for callers that start it as the lock screen shortcut. Not exported. -->
+        <activity
+            android:name=".SecureCalculator"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:taskAffinity="org.smartiscan.calculator.SecureCalculator"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            android:configChanges="smallestScreenSize|screenSize|orientation|keyboardHidden|keyboard|screenLayout|density|uiMode" />
+
+        <uses-library android:name="org.smartiscan.ui" />
+        <uses-library android:name="org.smartiscan.sdk" />
+    </application>
+</manifest>

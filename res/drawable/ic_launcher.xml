@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Own icon for when the theme has no icon for this app: a plain calculator. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="@color/launcher_bg" android:pathData="M0,0h108v108h-108z" />
+    <path android:fillColor="#FFE3E2E1" android:pathData="M30,22h48a4,4 0 0 1 4,4v14h-56v-14a4,4 0 0 1 4,-4z" />
+    <path android:fillColor="#FFF5F5F5" android:pathData="M26,46h12v12h-12zM42,46h12v12h-12zM58,46h12v12h-12zM74,46h8v12h-8z" />
+    <path android:fillColor="#FFF5F5F5" android:pathData="M26,62h12v12h-12zM42,62h12v12h-12zM58,62h12v12h-12z" />
+    <path android:fillColor="#FFE5483E" android:pathData="M74,62h8v24h-8z" />
+    <path android:fillColor="#FFF5F5F5" android:pathData="M26,78h28v8h-28zM58,78h12v8h-12z" />
+</vector>
